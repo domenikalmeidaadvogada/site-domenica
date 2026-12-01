@@ -221,6 +221,11 @@ footer a{color:var(--gold2)}
  .story{grid-template-columns:minmax(0,1fr)}
  .storyimg{order:2;justify-self:stretch}
 }
+
+.tour{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center;margin-top:34px}
+.tour video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#2e2621;display:block;box-shadow:0 28px 60px -30px rgba(0,0,0,.6)}
+.tour h3{font-size:22px;margin-bottom:8px}.tour p{color:var(--soft);margin:0;max-width:46ch}
+@media(max-width:760px){.tour{grid-template-columns:minmax(0,1fr)}.tour video{max-width:340px;margin:0 auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quem tem direito ao BPC/LOAS?", "acceptedAnswer": {"@type": "Answer", "text": "O BPC é um benefício assistencial de um salário mínimo para pessoas com 65 anos ou mais e para pessoas com deficiência de longo prazo que vivem em família de baixa renda. Em regra, a renda por pessoa da casa deve ser de até 1/4 do salário mínimo, mas outros sinais de vulnerabilidade também podem ser considerados. Não exige contribuição ao INSS, e é preciso estar inscrito no CadÚnico."}}, {"@type": "Question", "name": "Quais são os requisitos da aposentadoria rural?", "acceptedAnswer": {"@type": "Answer", "text": "Em regra, 60 anos de idade para homens e 55 para mulheres, com 15 anos de atividade rural comprovada, mesmo sem contribuição em carnê. A comprovação é feita com documentos que mostrem o trabalho no campo ou na pesca ao longo dos anos."}}, {"@type": "Question", "name": "Professora ou professor se aposenta mais cedo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Quem comprova tempo de efetivo exercício no magistério na educação infantil, no ensino fundamental ou no médio tem regras com idade e tempo de contribuição menores. A regra aplicável depende de quando a pessoa começou a contribuir e de o vínculo ser com o INSS ou com regime próprio do município ou do estado."}}, {"@type": "Question", "name": "O INSS negou meu pedido. E agora?", "acceptedAnswer": {"@type": "Answer", "text": "É possível apresentar recurso administrativo ao Conselho de Recursos da Previdência Social, em regra no prazo de 30 dias da ciência da decisão, ou levar o caso à Justiça. Antes, vale entender o motivo do indeferimento, que vem na carta do INSS."}}, {"@type": "Question", "name": "Posso fazer divórcio em cartório?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, quando o casal está de acordo. Com filhos menores ou incapazes, é preciso que guarda, convivência e pensão já tenham sido resolvidas na Justiça. A presença de advogado é obrigatória."}}, {"@type": "Question", "name": "A pensão alimentícia acaba automaticamente aos 18 anos?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A maioridade não encerra a pensão de forma automática: quem paga precisa pedir a exoneração, e o filho tem a chance de mostrar que ainda precisa, por exemplo por estar estudando."}}, {"@type": "Question", "name": "Qual o prazo para abrir o inventário?", "acceptedAnswer": {"@type": "Answer", "text": "A lei prevê que o inventário seja aberto em até 2 meses do falecimento. O atraso pode gerar multa no imposto sobre a herança (ITCMD), conforme a lei de cada estado. Quando todos os herdeiros concordam e são maiores, o inventário pode ser feito em cartório."}}, {"@type": "Question", "name": "O que é o CNIS e por que ele importa?", "acceptedAnswer": {"@type": "Answer", "text": "O CNIS é o cadastro do INSS com seus vínculos de trabalho e contribuições. Ele pode ser consultado no Meu INSS. Erros ou períodos faltando no CNIS podem atrasar ou diminuir o benefício, e por isso vale conferir antes de pedir a aposentadoria."}}]}</script>
 </head>
@@ -285,6 +290,11 @@ footer a{color:var(--gold2)}
   <figure><img src="img/sala.webp" alt="Cantinho do café" loading="lazy"><figcaption>Cantinho do café</figcaption></figure>
   <figure><img src="img/cafe.webp" alt="Fachada do escritório, nº 529" loading="lazy"><figcaption>Fachada</figcaption></figure>
   <figure><img src="img/fachada.webp" alt="Entrada do escritório" loading="lazy"><figcaption>Entrada</figcaption></figure>
+ </div>
+
+ <div class="tour">
+  <video controls playsinline preload="none" poster="img/capa-video.webp" aria-label="Vídeo: um passeio pelo escritório"><source src="video/apresentacao.mp4" type="video/mp4"></video>
+  <div><h3>Um passeio pelo escritório</h3><p>Conheça em menos de um minuto o espaço onde recebemos cada cliente, da entrada à sala de atendimento.</p></div>
  </div>
 </div></section>
 
