@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /obrigado.html
+Disallow: /guia-obrigado.html
+Disallow: /guia/
 
 Sitemap: https://domenicaalmeidaadvogada.com.br/sitemap.xml
